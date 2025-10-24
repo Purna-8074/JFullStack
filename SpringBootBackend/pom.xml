@@ -59,7 +59,7 @@
 	</dependencies>
 
 	<build>
-	<finalname>pback</finalname>
+	<finalName>pback</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
